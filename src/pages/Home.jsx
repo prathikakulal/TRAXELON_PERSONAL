@@ -214,7 +214,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-surface-border py-8 px-6">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+        <div className="max-w-full mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <Shield className="w-5 h-5 text-primary" />
             <span className="font-display text-lg tracking-widest text-text-primary">

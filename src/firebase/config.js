@@ -3,12 +3,12 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDnZgChy8R3WoCCTDG2VPw19MYz7JRHDiw",
-  authDomain: "traxalon-baf10.firebaseapp.com",
-  projectId: "traxalon-baf10",
-  storageBucket: "traxalon-baf10.firebasestorage.app",
-  messagingSenderId: "76983184891",
-  appId: "1:76983184891:web:ee7592a8ceddd1ea54ef5e",
+  apiKey: "AIzaSyAEhfZ0z7bmHUpcz93UEOCfULfAjEu2BrI",
+  authDomain: "traxelon-b4fed.firebaseapp.com",
+  projectId: "traxelon-b4fed",
+  storageBucket: "traxelon-b4fed.firebasestorage.app",
+  messagingSenderId: "596504410021",
+  appId: "1:596504410021:web:6a4671f3efe9b3bf301a4c",
 };
 
 const app = initializeApp(firebaseConfig);
